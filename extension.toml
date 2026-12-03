@@ -12,6 +12,8 @@ languages = [
     "Astro",
     "HTML",
     "JavaScript",
+    "JSX",
+    "TypeScript",
     "TSX",
     "Svelte",
     "Elixir",
